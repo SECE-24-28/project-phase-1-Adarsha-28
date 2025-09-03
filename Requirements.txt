@@ -1,0 +1,15 @@
+PATIENT MANAGEMENT SYSTEM
+
+1) Tracks Patient details
+2) Patient Records -> id, name, age, gender, admitted_status(yes/no), contact_no, cause
+3) About Patients -> id, cause, admitted_date, discharge_date, room_no, doctor_name, expenses (medical_insurance, scans) 
+
+PatientDetails: 
+    id,age -> int
+    name,gender,admitted_status(yes/no),contact_no,cause -> String
+
+PatientRcords:
+    id,room_no -> int
+    cause,admitted_date,discharge_date,doctor_name -> String
+    expenses -> expenses
+
